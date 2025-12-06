@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TBA Tech - Life-Time Digital Command @ ₹2000</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --color-navy: #001f3f;
+            --color-gold: #FFC300;
+            --color-danger: #D61A3C;
+        }
+        body { font-family: 'Roboto', sans-serif; background-color: #f8f8f8; }
+        .bg-navy { background-color: var(--color-navy); }
+        .text-gold { color: var(--color-gold); }
+        .border-gold { border-color: var(--color-gold); }
+        .shadow-tba { box-shadow: 0 8px 25px -5px rgba(0, 0, 0, 0.4); }
+        .form-container { max-width: 500px; }
+        .icon-pulse { animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+        /* Screenshot Gallery Styling */
+        .screenshot-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .screenshot-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 0.75rem;
+            object-fit: cover;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        .screenshot-card img:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="text-gray-900">
+
+    <!-- Header -->
+    <header class="bg-navy shadow-tba py-4">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+            <i class="ri-code-s-slash-line text-4xl text-gold icon-pulse"></i>
+            <span class="text-3xl font-extrabold text-white ml-3">TBA Tech</span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="bg-navy text-white py-20 md:py-24 shadow-tba">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <p class="text-gold text-lg font-bold animate-pulse-slow">EXCLUSIVE LAUNCH OFFER | LIFE-TIME DEAL</p>
+            <h1 class="text-5xl md:text-6xl font-black mt-4 mb-6 leading-tight">
+                ZERO-LOSS FEES RECOVERY SYSTEM
+            </h1>
+            <p class="text-gray-300 text-xl max-w-2xl mx-auto">
+                आपका पैसा मार्केट में नहीं डूबेगा। Coaching Command आपके हर छात्र को ट्रैक करेगा।
+            </p>
+        </div>
+    </section>
+
+    <!-- 💥 NEW: APP SHOWCASE SECTION -->
+    <section id="app-showcase" class="py-16 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-10 text-center text-blue-dark">APP DEMO: SEE THE POWER</h2>
+            <p class="text-lg text-center text-gray-700 mb-8">
+                Coaching Command के सबसे खतरनाक फीचर्स देखें। यह एक साधारण App नहीं, बल्कि आपका **डिजिटल वसूली एजेंट** है।
+            </p>
+
+            <div id="screenshot-gallery" class="screenshot-grid">
+                
+                <!-- INSTRUCTIONS: अपनी असली App Photos यहां डालें -->
+                <div class="screenshot-card">
+                    <img src="https://placehold.co/600x400/cc0000/ffffff?text=1.+VASOOLI+DASHBOARD" alt="Vasooli Dashboard Screen">
+                    <p class="mt-2 text-center text-sm font-semibold text-danger">#1 RED ZONE: फीस बकाया लिस्ट</p>
+                </div>
+                
+                <div class="screenshot-card">
+                    <img src="https://placehold.co/600x400/003366/ffffff?text=2.+ONE-CLICK+WHATSAPP" alt="WhatsApp Alert Screen">
+                    <p class="mt-2 text-center text-sm font-semibold text-blue-dark">#2 SHAME MESSAGE: ऑटोमेटिक WhatsApp</p>
+                </div>
+                
+                <div class="screenshot-card">
+                    <img src="https://placehold.co/600x400/FFC300/1c2e4a?text=3.+AUDIT+REPORT+PDF" alt="Audit Report PDF Screen">
+                    <p class="mt-2 text-center text-sm font-semibold text-gold">#3 लीगल प्रूफ: Financial Audit PDF</p>
+                </div>
+
+                <div class="screenshot-card">
+                    <img src="https://placehold.co/600x400/1b5e20/ffffff?text=4.+ATTENDANCE+ALERT" alt="Attendance Alert Screen">
+                    <p class="mt-2 text-center text-sm font-semibold text-gray-700">#4 Bunking Alert: हाजिरी</p>
+                </div>
+                
+                <!-- NOTE TO AKASH: ऊपर दिए गए 'src' लिंक को अपनी असली App Screenshot URL से बदलें। -->
+                <!-- Example: src="https://i.ibb.co/XYZ123/my_vasooli_screen.jpg" -->
+                
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Form Section -->
+    <section id="lead-form" class="py-16 bg-white">
+        <div class="form-container w-full mx-auto px-6">
+            <div class="text-center mb-10">
+                <h1 class="text-4xl md:text-5xl font-black text-danger mb-2">
+                    LIFE-TIME DEAL: ₹2000/-
+                </h1>
+                <p class="text-xl text-gray-700">
+                    यह फ़ॉर्म भरें और अपनी डील बुक करें। ₹2000 मात्र **सेटअप कॉस्ट** है। कोई मंथली चार्ज नहीं।
+                </p>
+            </div>
+
+            <!-- THE FORM: CORRECTED FORMSPREE ACTION -->
+            <form id="contactForm" action="https://formspree.io/f/xrbnldqp" method="POST" class="bg-gray-100 p-8 rounded-xl shadow-tba space-y-6 border-t-4 border-gold">
+                
+                <h3 class="text-2xl font-bold text-blue-dark text-center">क्लाइंट रजिस्ट्रेशन</h3>
+
+                <!-- Hidden field for the recipient email -->
+                <input type="hidden" name="_replyto" value="ak9939086780@gmail.com">
+                <input type="hidden" name="_subject" value="TBA URGENT LEAD: ₹2000 LifeTime Client">
+
+                <div>
+                    <label for="name" class="block text-sm font-semibold text-gray-700 mb-1">आपका नाम (Your Name)</label>
+                    <input type="text" id="name" name="Client_Name" required class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-danger">
+                </div>
+
+                <div>
+                    <label for="coachingName" class="block text-sm font-semibold text-gray-700 mb-1">कोचिंग/स्कूल का नाम (Institute Name)</label>
+                    <input type="text" id="coachingName" name="Institute_Name" required class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-danger">
+                </div>
+
+                <div>
+                    <label for="contactNumber" class="block text-sm font-semibold text-gray-700 mb-1">WhatsApp नंबर (Direct Contact)</label>
+                    <input type="tel" id="contactNumber" name="Contact_Number" required class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-danger">
+                </div>
+
+                <div>
+                    <label for="city" class="block text-sm font-semibold text-gray-700 mb-1">शहर (City/State)</label>
+                    <input type="text" id="city" name="City" required class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-danger" placeholder="जैसे: पटना/मुंबई/बक्सर">
+                </div>
+                
+                <button type="submit" class="w-full bg-danger text-white font-black py-3 rounded-full shadow-lg hover:bg-danger/90 transition-all duration-300">
+                    <i class="ri-rocket-line"></i> GET YOUR SYSTEM NOW (₹2000 SETUP)
+                </button>
+            </form>
+
+            <p class="text-center text-sm text-gray-500 mt-6">
+                *TBA Tech: Authority on Every System.*
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white p-6 text-center">
+        <p>&copy; 2025 TBA Tech. Built by Akash Maurya.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Function to handle form submission (This ensures the user gets a confirmation)
+            const form = document.getElementById('contactForm');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const formData = new FormData(form);
+                    const name = formData.get('Client_Name');
+                    const number = formData.get('Contact_Number');
+                    
+                    fetch(form.action, {
+                        method: form.method,
+                        body: formData,
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    }).then(response => {
+                        if (response.ok) {
+                            alert(`SUCCESS! ${name} Sir, aapki deal book ho gayi hai. Hamari team aapse turant ${number} par contact karegi. Dhanwad!`);
+                            form.reset();
+                        } else {
+                            response.json().then(data => {
+                                if (Object.hasOwn(data, 'errors')) {
+                                    alert('ERROR: Form submission failed. Please check your details.');
+                                } else {
+                                    alert('ERROR: Server side issue.');
+                                }
+                            });
+                        }
+                    }).catch(error => {
+                        alert('ERROR: Network issue or Formspree key problem.');
+                    });
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
